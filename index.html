@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intern Web Developer | Portfolio</title>
+    <meta
+      name="description"
+      content="Landing page portfolio hiện đại, tối giản dành cho Intern Web Developer."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="container nav">
+        <a class="logo" href="#hero">NOVA.dev</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Mở menu điều hướng">
+          ☰
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero" class="hero section">
+        <div class="container hero-content">
+          <p class="eyebrow">Intern Web Developer Portfolio</p>
+          <h1>Xin chào, mình là <span>Nguyen Van A</span></h1>
+          <p class="hero-description">
+            Mình tập trung xây dựng giao diện web hiện đại, tối ưu trải nghiệm người dùng và
+            viết code sạch để dễ bảo trì.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Xem dự án</a>
+            <a class="btn btn-ghost" href="#contact">Liên hệ</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <h2>About</h2>
+          <p>
+            Mình là sinh viên năm cuối ngành Công nghệ thông tin, yêu thích phát triển Front-end.
+            Hiện tại mình đang tìm cơ hội thực tập để rèn luyện kỹ năng thực chiến và đóng góp vào
+            các sản phẩm thực tế.
+          </p>
+        </div>
+      </section>
+
+      <section id="skills" class="section section-alt">
+        <div class="container">
+          <h2>Skills</h2>
+          <div class="skills-grid">
+            <article class="card">
+              <h3>Frontend</h3>
+              <p>HTML5, CSS3, JavaScript (ES6+), Responsive Design</p>
+            </article>
+            <article class="card">
+              <h3>Tools</h3>
+              <p>Git/GitHub, VS Code, Figma, Chrome DevTools</p>
+            </article>
+            <article class="card">
+              <h3>Soft Skills</h3>
+              <p>Teamwork, chủ động học hỏi, quản lý thời gian, giao tiếp rõ ràng</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <h2>Projects</h2>
+          <div class="projects-grid">
+            <article class="card project-card">
+              <h3>Portfolio Website</h3>
+              <p>Website giới thiệu bản thân với giao diện tối giản và tối ưu trên mobile.</p>
+              <a href="#" aria-label="Xem chi tiết Portfolio Website">Xem chi tiết →</a>
+            </article>
+            <article class="card project-card">
+              <h3>Task Manager UI</h3>
+              <p>Thiết kế giao diện quản lý công việc, tập trung vào khả năng sử dụng.</p>
+              <a href="#" aria-label="Xem chi tiết Task Manager UI">Xem chi tiết →</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section section-alt">
+        <div class="container">
+          <h2>Contact</h2>
+          <p>Bạn có thể liên hệ với mình qua email hoặc LinkedIn:</p>
+          <ul class="contact-list">
+            <li>Email: <a href="mailto:nguyenvana.dev@gmail.com">nguyenvana.dev@gmail.com</a></li>
+            <li>
+              LinkedIn:
+              <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer"
+                >linkedin.com/in/nguyenvana</a
+              >
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2026 Nguyen Van A. Built with HTML, CSS & JavaScript.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
